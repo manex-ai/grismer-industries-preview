@@ -1,2 +1,2 @@
-# grismer-industries-preview
-Independent MANEX industrial equipment store concept for Grismer Industries
+# Grismer independent preview
+Historical advertised prices and labelled reference images; owner approval required.
